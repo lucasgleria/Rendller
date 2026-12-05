@@ -185,6 +185,8 @@ legend { font-weight: 650; margin-bottom: 10px; padding: 0; }
 .sim-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 12px; }
 .melhor { outline: 2px solid var(--accent); }
 .rodape { color: var(--muted); font-size: 12px; margin-top: 24px; }
+.rodape.apoio { margin-top: 8px; }
+.rodape a { color: var(--accent); }
 .recharts-text { fill: var(--muted); font-size: 12px; }
 .recharts-cartesian-grid line { stroke: var(--border); }
 .tooltip { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: var(--shadow); }

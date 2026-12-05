@@ -104,3 +104,7 @@ Publicado em **https://rendller.netlify.app/** pelo **Netlify** (`netlify.toml`)
 Para publicar uma versão a partir do computador: `npx netlify-cli deploy --build --prod`. Com o repositório conectado ao Netlify (*Add new site → Import an existing project → GitHub*), cada push publica sozinho.
 
 > Aviso: ferramenta de controle pessoal. Não é recomendação de investimento.
+
+---
+
+Se o Rendller te ajuda, você pode apoiar o projeto com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)

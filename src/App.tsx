@@ -116,6 +116,9 @@ export default function App() {
         <p className="rodape">
           Rendimento já decorrido usa o CDI realizado publicado pelo Banco Central; valores futuros são estimativas com o CDI de projeção e não garantem rentabilidade. {sync.ativo ? 'Dados sincronizados entre aparelhos, criptografados com a sua frase-senha.' : 'Seus dados ficam apenas neste navegador.'}
         </p>
+        <p className="rodape apoio">
+          Gostou do Rendller? <a href="https://buymeacoffee.com/lucasleria" target="_blank" rel="noopener noreferrer">Me pague um café</a>.
+        </p>
       </main>
     </>
   );
